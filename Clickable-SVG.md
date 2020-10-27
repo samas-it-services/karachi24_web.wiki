@@ -1,5 +1,7 @@
-This is the official guide to how we made our clickable image. 
-```<body>
+This is the official guide to how we made our clickable image.
+Sample Code -  
+```html
+<body>
 <map name="infographic">
     <area shape="rect" coords="230,360,622,470"
           href="https://google.com"
