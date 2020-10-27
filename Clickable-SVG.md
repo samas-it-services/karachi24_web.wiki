@@ -1,6 +1,6 @@
 This is the official guide to how we made our clickable image.
 Sample Code -  
-```html
+
     <body>
     <map name="infographic">
         <area shape="rect" coords="230,360,622,470"
@@ -13,7 +13,7 @@ Sample Code -
         </area>
     </map>
     <img usemap="#infographic" src="./karachi_wordcloud_1.png" alt="Karachi 24 clickable image" />
-    </body>```
+    </body>
 
 1. The First step is to add your image to your repository
 2. Create a body tag, and a map as well as an image tag inside of that.
